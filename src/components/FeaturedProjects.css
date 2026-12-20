@@ -1,0 +1,104 @@
+.featured-list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(56px, 8vw, 104px);
+}
+
+.featured-card {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(28px, 4vw, 64px);
+  align-items: center;
+}
+
+.featured-card--flip .project-cover {
+  order: 2;
+}
+
+.project-cover {
+  position: relative;
+  border: 1px solid var(--border-strong);
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: #10101a;
+}
+
+.project-cover svg {
+  width: 100%;
+  height: 100%;
+}
+
+.featured-card__meta {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.featured-card__title {
+  margin-top: 14px;
+  font-size: clamp(28px, 3.4vw, 40px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.featured-card__desc {
+  margin-top: 16px;
+  color: var(--text-muted);
+  max-width: 56ch;
+}
+
+.featured-card__role {
+  margin-top: 18px;
+  padding-left: 14px;
+  border-left: 2px solid var(--accent);
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--text-muted);
+  max-width: 58ch;
+}
+
+.featured-card__resp-label {
+  margin-top: 24px;
+}
+
+.featured-card__resp {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.featured-card__resp li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 14.5px;
+  color: var(--text-muted);
+}
+
+.featured-card__resp li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+.featured-card .tags {
+  margin-top: 24px;
+}
+
+@media (max-width: 860px) {
+  .featured-card,
+  .featured-card--flip {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-card--flip .project-cover {
+    order: 0;
+  }
+}

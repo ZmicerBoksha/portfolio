@@ -1,0 +1,14 @@
+# Dependencies & build output
+node_modules
+dist
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Design reference, not part of the site (kept locally only)
+reference.jpeg

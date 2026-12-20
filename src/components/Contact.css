@@ -1,0 +1,67 @@
+.contact__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+
+.contact__lede {
+  font-size: clamp(20px, 2.4vw, 28px);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.45;
+  max-width: 26ch;
+}
+
+.contact__channels {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+
+.contact__channel {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 4px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-muted);
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.contact__channel:hover {
+  color: var(--text);
+  padding-left: 10px;
+}
+
+.contact__channel-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  width: 72px;
+  flex-shrink: 0;
+}
+
+.contact__channel-value {
+  flex: 1;
+  min-width: 0; /* allow shrinking below content width so the ellipsis works */
+  font-size: 15px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.contact__channel-arrow {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+@media (max-width: 860px) {
+  .contact__inner {
+    /* minmax(0, …) prevents the long-URL track from forcing page-wide overflow */
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
