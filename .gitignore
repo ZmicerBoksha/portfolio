@@ -9,6 +9,3 @@ dist
 .DS_Store
 .idea/
 .vscode/
-
-# Design reference, not part of the site (kept locally only)
-reference.jpeg
