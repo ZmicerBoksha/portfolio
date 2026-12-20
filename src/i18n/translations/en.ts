@@ -50,7 +50,7 @@ export const en: Translations = {
     title: 'About',
     paragraphs: [
       'I am a frontend engineer with 11+ years of commercial experience, working primarily with React, TypeScript and JavaScript. My focus is enterprise applications and data-heavy products — fintech tools, Web3 platforms, marketplaces — where interfaces carry real complexity: large state trees, heavy data flows, and users who depend on the tool every day.',
-      'I own the frontend side of product engineering end to end: architecture decisions and microfrontend structure, REST API integration in collaboration with backend teams, technical decisions and code review, planning and estimation. I remain a hands-on coder — comfortable going deep into a single component and equally comfortable defining how modules communicate across a platform.',
+      'I contribute throughout the frontend development lifecycle — from architectural design and technical decisions to implementation, REST API integration, code reviews, planning and estimation. I remain a hands-on engineer — comfortable going deep into a single component and equally comfortable defining how modules communicate across a platform.',
       'Beyond delivery, I invest in the people side of engineering: mentoring colleagues, reviewing code with an eye for long-term cost rather than short-term speed, and teaching frontend development at IT-Academy. I adapt quickly to unfamiliar domains and codebases, and work well both independently and as part of a cross-functional team.',
     ],
   },
@@ -63,7 +63,7 @@ export const en: Translations = {
     content: {
       aetsoft: {
         description:
-          'A portfolio of Web3 and fintech products built at Aetsoft: an NFT marketplace, an NFT launchpad, loyalty systems and financial applications — complex interfaces where real users move real money.',
+          'A portfolio of Web3 and fintech products built at Aetsoft: an NFT marketplace, an NFT launchpad, loyalty systems and financial applications — combining complex financial scenarios with blockchain service integrations.',
         role: 'Senior Software Developer — took products from concept to first production build; responsible for frontend architecture, refactoring and integration with REST and Blockchain APIs.',
         responsibilities: [
           'Development of complex components and features for production systems',
@@ -184,7 +184,7 @@ export const en: Translations = {
       },
       aetsoft: {
         context:
-          'Complex products across Web3 and fintech: NFT marketplace, NFT launchpad, loyalty systems and financial applications. Day-to-day frontend engineering on production systems with real users and real money flows.',
+          'Complex products across Web3 and fintech: NFT marketplace, NFT launchpad, loyalty systems and financial applications. Development and evolution of production systems with complex financial scenarios and REST / Blockchain API integrations.',
         responsibilities: [
           'Development of complex components and features',
           'Integration with REST and Blockchain APIs',

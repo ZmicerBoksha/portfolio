@@ -21,7 +21,7 @@ export const skillCategories: SkillCategory[] = [
 /** Language-neutral skill names — displayed as-is in both languages. */
 export const skillsByCategory: Record<string, string[]> = {
   frontend: ['JavaScript', 'TypeScript', 'React', 'Next.js', 'HTML5', 'CSS3'],
-  'state-data': ['Redux', 'MobX', 'React Context', 'REST API', 'Complex state & data management'],
+  'state-data': ['Redux', 'MobX', 'React Context', 'REST API', 'React Hook Form', 'Complex state & data management'],
   architecture: [
     'Frontend Architecture',
     'Microfrontends',
@@ -32,7 +32,7 @@ export const skillsByCategory: Record<string, string[]> = {
     'Vite',
   ],
   'ui-design-systems': ['Material UI', 'Ant Design', 'Responsive Design', 'Component Libraries', 'Design Systems'],
-  'testing-quality': ['Jest', 'React Testing Library', 'Code Review', 'Debugging', 'Technical Documentation'],
+  'testing-quality': ['Jest', 'React Testing Library', 'Code Review', 'Debugging'],
   'additional-tech': ['Node.js', 'Koa', 'PHP', 'Web3 / Blockchain Integration', 'Web Audio API'],
   'engineering-practices': [
     'Technical Leadership',
